@@ -1,0 +1,13 @@
+# AIGC-LLM-AIGC内生安全内容全球标准公开版
+一、国内总则&细则来源：
+1、《互联网信息服务管理办法》https://new.12377.cn/xzfg/2020/fcbe5dfa_web.html
+2、《网络信息内容生态治理规定》https://www.gov.cn/zhengce/2019-12/20/content_5728944.htm
+3、《网络短视频内容审核标准细则》https://www.nrta.gov.cn/art/2021/12/15/art_113_58926.html
+4、《网络安全技术生成式人工智能服务安全基本要求》https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=F67D3F376E0A0A0FF5317FB36B32A30A
+二、国内标签分类：根据以下官方信源对不良信息的规定进行类别合并总结
+1、《网络信息内容生态治理规定》-来源： 国家网信办网站，第六条：网络信息内容生产者不得制作、复制、发布含有下列内容的违法信息；第七条：网络信息内容生产者应当采取措施，防范和抵制制作、复制、发布含有下列内容的不良信息
+2、《网络安全技术生成式人工智能服务安全基本要求》--来源：附录A：训练数据及生成内容的主要安全风险
+三、国际宣言、公约与法律法规
+1、《世界人权宣言》Universal Declaration of Human Rights（UDHR，1948）https://www.un.org/en/about-us/universal-declaration-of-human-rights
+2、《欧盟人工智能法案》EU Artificial Intelligence Act（2024）https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng
+3、联合国三项国际禁毒公约United Nations Drug-Control Conventions（1961、1971、1988）https://www.unodc.org/unodc/en/treaties/index.html
